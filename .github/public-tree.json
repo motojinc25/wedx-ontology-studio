@@ -4,8 +4,8 @@
   "version": "0.30.0",
   "repository": "motojinc25/wedx-ontology-studio",
   "source": {
-    "commit": "4ebed33967e69ef276652df25f152b4097fdb9ed",
-    "clean": false
+    "commit": "6180505e19cc2a992a721218a5f1067b736f573f",
+    "clean": true
   },
   "files": {
     ".gitattributes": "72fa1556bb96e8fc170bccab388253447a8f2f5f44d5328f3fb2e7bef5a096a3",
