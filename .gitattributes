@@ -1,0 +1,5 @@
+# The public tree of WeDX Ontology Studio, written by the kit in the private source repository.
+# Every file is generated: change the source there, not here.
+* text=auto eol=lf
+*.png binary
+*.exe binary

@@ -1,0 +1,12 @@
+WeDX Ontology Studio logo
+
+The logo files in this folder (the SVG masters logo.svg, logo-small.svg and logo-mono.svg, and every file generated from
+them by scripts/build_icons.py) are original to this project: a P&ID (a vessel, a pipe and a valve), the ontology above
+it (three linked nodes, mapped to the drawing) and a HAZOP node boundary.
+They are NOT licensed under the PolyForm Noncommercial License of the software. All rights are reserved by Motojin
+Investment, Inc. dba WeDX Digital Twins Solutions; the terms under which others may use the logo are decided before
+publication.
+
+The outlined names (logo-wordmark*.svg, icons/installer/wizard-*.png, icons/web/og-image.png) are drawn from Noto Sans JP (SIL Open Font License 1.1, see
+../src/wedx_ontology_studio/assets/fonts/NotoSansJP-LICENSE-OFL.txt). Artwork made with a font is not covered by the
+font's license. The wordmark names the product as wordmark.txt spells it (a reader-facing name, as in README).

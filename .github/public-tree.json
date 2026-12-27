@@ -1,0 +1,30 @@
+{
+  "schema": "wedx-ontology-studio.public-tree/1",
+  "product": "WeDX Ontology Studio",
+  "version": "0.30.0",
+  "repository": "motojinc25/wedx-ontology-studio",
+  "source": {
+    "commit": "4ebed33967e69ef276652df25f152b4097fdb9ed",
+    "clean": false
+  },
+  "files": {
+    ".gitattributes": "72fa1556bb96e8fc170bccab388253447a8f2f5f44d5328f3fb2e7bef5a096a3",
+    ".github/ISSUE_TEMPLATE/bug_report.yml": "bae3c6c78a8760ab336f470a26375d88332c901b7ebdf3587e832fce477819d9",
+    ".github/ISSUE_TEMPLATE/config.yml": "514e8c827e6e5a1f1d0f17ce648ecf2594091c3003598b3b7da18f692141ef8c",
+    ".gitignore": "cb1856bbb0b4401e9dd5d461f6fe395d972adcd4f9c1cf2117ccced95a80c781",
+    "ATTRIBUTION.md": "bc1ec396f77690311a01fc7deca995d8501f348330dbb8df013bb6747b2dc468",
+    "LICENSE": "c3efa107f1c65c9bb7899c366ad3464f29eac99a1d558d883fbdbff3984c968a",
+    "LICENSE-COMMERCIAL.md": "cc51a517ee1aaff395ab7dad3670755638ae9a6465511bf362d6002bec7e8258",
+    "NOTICE.md": "8a8d13aa29fc88f903685610f04d53bd623bb8a3c6dec0e2ad4c1ea0a13bf9d5",
+    "README.ja.md": "dec67d7b9553ded1f625d33d19a6d9ecb35de03f97d5005dad0669e2ac3f4fcd",
+    "README.md": "c040c9bfa01d95c4d2b788273c59c9146dcad1576e59055a8c25662158f6a2c0",
+    "SECURITY.md": "18f1d80a977c0e7416f100f65c4a72a91b8f3e2f190d0e77548f2fb055967ff8",
+    "TERMS.txt": "ae5f071fe963d8a25df3f09188fc0451e362404c525b31c8ffe7405b25fb63cf",
+    "THIRD_PARTY_NOTICES.md": "53f7d415cc2d25f2868b084085a7cebcfcf9337050b1389abf86b7fe7adf50d2",
+    "docs/images/LICENSE-LOGO.txt": "9ab6975e692282cb27519c24aa751638f6ea6e47f56461588e076610e0c9d211",
+    "docs/images/drawing.png": "18434f93cf7c08e0da10257bbf8ccfdf45cf9dc5bab975fa22480e81f84d17cf",
+    "docs/images/logo.png": "32ceecd05994884a0a23d62c916b9e3e660368e3de9325ab8e41e1d62e71b105",
+    "docs/images/ontology.png": "1c4c811941b08fea4f0eee83b26eb5518431c7c5f683d63be60d876d3d9b92a7",
+    "docs/images/plant-view.png": "1beb74676de07369edf784bd31721170d857913cd7143fbe58ba8d068efbf90a"
+  }
+}

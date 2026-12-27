@@ -1,0 +1,46 @@
+name: Bug report / 不具合の報告
+description: Something in WeDX Ontology Studio or its installer does not work as described. / 説明どおりに動かない。
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not attach drawings or files you may not share. Security problems: see SECURITY.md, not an issue.
+        License or commercial questions: the contact form at https://wedx.cc (in Japan https://motojin.com).
+
+        共有してよいか分からない図面やファイルは添付しないでください。セキュリティの問題は SECURITY.md へ。
+        ライセンスや商用のご相談は https://motojin.com（日本）または https://wedx.cc のフォームへ。
+  - type: input
+    id: version
+    attributes:
+      label: Version / バージョン
+      description: Help > About, or the installer's file name. / ヘルプ > バージョン情報、またはインストーラーのファイル名
+      placeholder: "0.30.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows のバージョン
+      placeholder: Windows 11 24H2, x64
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現の手順
+      description: Which sample or kind of drawing, what you did, in order. / どのサンプルや図面の種類で、何をしたか
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happened and what you expected / 起きたことと期待したこと
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or screenshot / ログやスクリーンショット
+      description: The Log pane's Copy button copies the log. Remove anything you may not share. / ログペインの「コピー」でログをコピーできます
+      render: text

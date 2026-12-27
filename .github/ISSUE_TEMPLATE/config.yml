@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Commercial license, evaluation, other questions
+    url: https://wedx.cc
+    about: Companies, including evaluation, need a commercial license. Use the contact form at wedx.cc.
+  - name: 商用ライセンス、評価、そのほかのご相談（日本）
+    url: https://motojin.com
+    about: 企業でのご利用（評価を含む）には商用ライセンスが必要です。motojin.com のフォームからどうぞ。
+  - name: Security problem / セキュリティの問題
+    url: https://github.com/motojinc25/wedx-ontology-studio/security/advisories/new
+    about: Report privately; please do not open a public issue. / 非公開で報告してください。

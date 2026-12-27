@@ -1,0 +1,55 @@
+WeDX Ontology Studio -- Preview Terms of Use
+Version 1, effective 2026-11-21
+
+Motojin Investment, Inc. dba WeDX Digital Twins Solutions ("we", "us") provides WeDX Ontology Studio and its toolkit wedx-ontology (the "Software") as a preview. By agreeing you accept these terms in addition to the license of the Software. If you do not agree, do not install or use the Software.
+
+1. Preview. The Software is a preview for evaluation. It may contain errors and may change or stop without notice. It is not intended for production work.
+
+2. Outputs are not engineering judgment. The outputs of the Software (drawings, ontology data, checks, HAZOP nodes, 2.5D views and the like) are aids for engineering work and may be incomplete or wrong. They do not replace review and judgment by qualified engineers. Do not use them as the only basis of any safety, design, operation or regulatory decision.
+
+3. Your files. Keep backups of your files. The Software writes only into the folders you choose and into its own settings. It does not send your files or results to us or to anyone else.
+
+4. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT.
+
+5. LIMITATION OF LIABILITY. TO THE EXTENT PERMITTED BY LAW, WE ARE NOT LIABLE FOR ANY DAMAGES ARISING OUT OF OR RELATED TO THE SOFTWARE OR THESE TERMS, INCLUDING DAMAGE TO COMPUTERS, LOSS OF DATA, LOSS OF PROFITS AND INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, UNDER ANY LEGAL THEORY. TO THE EXTENT PERMITTED BY LAW, OUR TOTAL LIABILITY IS ZERO (USD 0). THIS SECTION DOES NOT LIMIT LIABILITY FOR DAMAGES CAUSED BY OUR WILLFUL MISCONDUCT OR GROSS NEGLIGENCE, OR ANY LIABILITY THAT CANNOT BE LIMITED UNDER APPLICABLE LAW, INCLUDING THE MANDATORY RIGHTS OF CONSUMERS.
+
+6. Licenses. The Software is licensed under the PolyForm Noncommercial License 1.0.0. Companies (evaluation included) and public enterprises need a commercial license. Where a commercial license agreement with us applies, it prevails over these terms to the extent they conflict.
+
+7. Changes. A later version of the Software may come with changed terms and will ask you to accept them again.
+
+8. Governing law. These terms are governed by the laws of the State of Hawaii, USA, without regard to its conflict of laws rules. This does not deprive a consumer of the protection of the mandatory laws of the country where they live.
+
+9. Severability. If a part of these terms is void or unenforceable, the rest stays in force, and a limitation that is void applies to the extent the law allows.
+
+10. Language. These terms are provided in English and Japanese. If they differ, the English text prevails, unless the law requires otherwise.
+
+Contact: https://wedx.cc (Japan: https://motojin.com)
+
+------------------------------------------------------------------------------
+
+WeDX Ontology Studio プレビュー版利用条件
+第 1 版、2026-11-21 発効
+
+Motojin Investment, Inc. dba WeDX Digital Twins Solutions（以下「当社」）は、WeDX Ontology Studio とそのツールキット wedx-ontology（以下「本ソフトウェア」）をプレビュー版として提供します。同意することで、利用者は本ソフトウェアのライセンスに加えて、この条件を受け入れたものとします。同意しない場合は、本ソフトウェアをインストールまたは使用しないでください。
+
+1. プレビュー版。本ソフトウェアは評価用のプレビュー版です。誤りを含むことがあり、予告なく変更または提供を中止することがあります。本番の業務での使用を想定していません。
+
+2. 出力は技術的な判断ではありません。本ソフトウェアの出力（図面、オントロジーのデータ、チェック、HAZOP ノード、2.5D の表示など）は技術作業の補助であり、不完全または誤っていることがあります。資格ある技術者による確認と判断に代わるものではありません。安全、設計、運転または法規に関する判断の唯一の根拠として使用しないでください。
+
+3. 利用者のファイル。ファイルのバックアップを取ってください。本ソフトウェアは、利用者が選んだフォルダーと自身の設定にだけ書き込みます。利用者のファイルや結果を、当社にも他の誰にも送信しません。
+
+4. 無保証。本ソフトウェアは「現状有姿」かつ「提供可能な範囲」で提供され、商品性、特定目的への適合性、正確性および権利の非侵害を含め、明示または黙示を問わず、いかなる保証もしません。
+
+5. 責任の制限。法令で認められる範囲で、当社は、本ソフトウェアまたはこの条件に起因または関連する損害（コンピュータの損傷、データの消失、逸失利益、間接損害、付随的損害、特別損害および結果的損害を含みます）について、法的根拠のいかんを問わず、一切の責任を負いません。法令で認められる範囲で、当社の責任の総額は 0 円とします。ただし、当社の故意または重大な過失による損害、および適用される法令（消費者の強行法規上の権利を含みます）により制限できない責任については、この限りではありません。
+
+6. ライセンス。本ソフトウェアは PolyForm Noncommercial License 1.0.0 のもとで提供されます。企業（評価を含みます）および公営企業での利用には商用ライセンスが必要です。当社との商用ライセンス契約が適用される場合、この条件と抵触する範囲で、その契約が優先します。
+
+7. 変更。本ソフトウェアの後の版では条件が変わることがあり、その場合はもう一度同意を求めます。
+
+8. 準拠法。この条件は、抵触法の規定にかかわらず、米国ハワイ州の法律に準拠します。ただし、消費者が居住する国の強行法規による保護を奪うものではありません。
+
+9. 分離可能性。この条件の一部が無効または執行不能とされた場合でも、残りの部分は引き続き有効とし、無効とされた制限は法令で認められる範囲で適用されます。
+
+10. 言語。この条件は英語と日本語で提供されます。両者に違いがある場合は、法令が別に定める場合を除き、英語の文面が優先します。
+
+お問い合わせ: https://motojin.com（日本以外: https://wedx.cc）
